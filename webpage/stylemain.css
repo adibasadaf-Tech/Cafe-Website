@@ -1,0 +1,131 @@
+*{
+	margin:0;
+	padding: 0;
+}
+header{
+	background-image: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url(cafebg.jpg);
+	min-height: 100vh;
+	min-width: 100vw;
+	overflow-x: hidden;
+	background-size: cover;
+	background-position:center ;
+}
+body, html{
+	overflow-x: hidden;
+}       
+ul{
+ 	float:right;
+	list-style-type: none;
+	margin-top: 25px;
+}
+ul li{
+	display: inline-block;
+}
+
+ul li a{
+	color:#FFB6C1;
+	font-size: 15px;
+	font-family: garamond;
+	font-weight: 100;
+	padding:15px 20px;
+	border-radius: 5px;
+	text-decoration: none;
+	text-transform: uppercase;
+	transition: 0.4s;
+    display: inline-block;
+}
+ul li a:hover{
+     background-color: #FFF;
+     color:#000;
+}
+ul li.active a{
+	background-color: #FFF;
+     color:#000;
+}
+
+.logo img{
+	float: left;
+	width: 150px;
+	height: auto;
+}
+
+.main{
+	max-width: 1200px;
+	margin: auto;
+}
+.title{
+	position: absolute;
+	top:50%;
+	left: 50%;
+	transform: translate(-50%,-50%);
+	color: #fff;
+	padding: 0 70px;
+	width: 100%;
+	text-align: center;
+}
+.title h2{
+    font-size: 30px;
+    font-family:'juice itc';
+    font-weight: 100;
+    color: #fff;
+    letter-spacing: 2px;
+    line-height: 50px;
+}
+.title h1{
+    font-size: 40px;
+    font-family:'badley hand itc';
+    font-weight: 700;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    line-height: 70px;
+}
+.title p{
+    font-size: 14px;
+    font-family:'pristina';
+    font-weight: 100;
+    color: #fff;
+    letter-spacing: 5px;
+    line-height: 25px;
+    margin-bottom: 30px;
+}
+.line{
+	width: 150px;
+	height: 4px;
+	background: #FFB6C1;
+	margin: 10px auto;
+	border-radius: 5px;
+}
+.title button{
+	 font-size: 14px;
+	 font-family: sans-serif;
+	font-weight: 700;
+	color:#FFF;
+	background:none;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+	padding:12px 20px;
+    border: 1px solid #FFF;
+    border-radius:3px ;
+    outline: none;
+    cursor: pointer;
+    transition: 0.4s;
+}
+ .title button:hover{
+ 	background:#E6E6FA;
+ 	color: #000;
+ }
+.title button a{
+	color: #FFB6C1;
+	text-decoration: none;
+}
+.social-icons{
+	position: absolute;
+	right: 5%;
+	bottom: 8%;
+}
+.social-icons img{
+	width: 25px;
+	display: block;
+	margin: 25px 5px;
+}
